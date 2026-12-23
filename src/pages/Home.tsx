@@ -1,13 +1,13 @@
 import { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
-import { 
-  ArrowRight, 
-  Code, 
-  Smartphone, 
-  PenTool, 
-  LayoutTemplate, 
-  LineChart, 
-  Users, 
+import {
+  ArrowRight,
+  Code,
+  Smartphone,
+  PenTool,
+  LayoutTemplate,
+  LineChart,
+  Users,
   CheckCircle2,
   Globe,
   ShoppingBag,
@@ -18,6 +18,7 @@ import {
 import { CtaSection } from '../components/CtaSection';
 import { ConcentricRipple } from '../components/ConcentricRipple';
 import FaqSection from '../components/FaqSection';
+import InstagramPosters from '../components/InstagramPosters';
 import InstagramUgcReviews from '../components/InstagramUgcReviews';
 import SEO from '../components/SEO';
 import { trackGetStartedClick } from '../lib/analytics';
@@ -107,35 +108,35 @@ export default function Home() {
   ];
 
   const services = [
-    { 
-      title: "Web Development", 
-      icon: <Code size={24} className="text-[#EF4444]" />, 
-      desc: "High-performance websites and custom web applications built for modern businesses." 
+    {
+      title: "Web Development",
+      icon: <Code size={24} className="text-[#EF4444]" />,
+      desc: "High-performance websites and custom web applications built for modern businesses."
     },
-    { 
-      title: "App Development", 
-      icon: <Smartphone size={24} className="text-[#EF4444]" />, 
-      desc: "Engaging, scalable iOS and Android applications with native-level performance." 
+    {
+      title: "App Development",
+      icon: <Smartphone size={24} className="text-[#EF4444]" />,
+      desc: "Engaging, scalable iOS and Android applications with native-level performance."
     },
-    { 
-      title: "Graphic & UI/UX Design", 
-      icon: <PenTool size={24} className="text-[#EF4444]" />, 
-      desc: "Striking posters, branding identities, and human-centered digital experiences." 
+    {
+      title: "Graphic & UI/UX Design",
+      icon: <PenTool size={24} className="text-[#EF4444]" />,
+      desc: "Striking posters, branding identities, and human-centered digital experiences."
     },
-    { 
-      title: "ERP Development", 
-      icon: <LayoutTemplate size={24} className="text-[#EF4444]" />, 
-      desc: "Custom Enterprise Resource Planning architectures to streamline your operations." 
+    {
+      title: "ERP Development",
+      icon: <LayoutTemplate size={24} className="text-[#EF4444]" />,
+      desc: "Custom Enterprise Resource Planning architectures to streamline your operations."
     },
-    { 
-      title: "Business Strategy", 
-      icon: <LineChart size={24} className="text-[#EF4444]" />, 
-      desc: "Data-driven marketing, SEO optimization, and holistic strategic growth planning." 
+    {
+      title: "Business Strategy",
+      icon: <LineChart size={24} className="text-[#EF4444]" />,
+      desc: "Data-driven marketing, SEO optimization, and holistic strategic growth planning."
     },
-    { 
-      title: "HR Recruiting Services", 
-      icon: <Users size={24} className="text-[#EF4444]" />, 
-      desc: "Specialized technical talent acquisition to build high-impact, cohesive teams." 
+    {
+      title: "HR Recruiting Services",
+      icon: <Users size={24} className="text-[#EF4444]" />,
+      desc: "Specialized technical talent acquisition to build high-impact, cohesive teams."
     }
   ];
 
@@ -165,11 +166,23 @@ export default function Home() {
       logo: "/Yedz Media Client.png",
       category: "Digital Media & Creative",
     },
+    {
+      name: "Babu Dental Clinic",
+      logo: "/vercticla logo.png",
+      category: "Healthcare & Dental",
+      link: "https://www.babudental.in/",
+    },
+    {
+      name: "icon_talks",
+      logo: "/Screenshot 2026-12-23 114330.png",
+      category: "Digital Media & Creator",
+      link: "https://www.icontalks.in/",
+    },
   ];
 
   return (
     <div className="w-full bg-white">
-      <SEO 
+      <SEO
         title="Next-Gen Websites &amp; Mobile Apps That Hit Different ⚡"
         description="We engineer insane websites, 60fps mobile apps &amp; high-converting business platforms. ⚡ Freelance speed, enterprise craft, zero agency fluff 🚀"
         canonicalPath="/"
@@ -182,7 +195,7 @@ export default function Home() {
       */}
       <section className="relative min-h-[90vh] md:min-h-screen flex flex-col justify-center overflow-hidden bg-[#0B0B0F] px-6 sm:px-10 py-24">
         {/* Scoped Hero Visual Environment (Prepared for Vectors) */}
-        <div 
+        <div
           className="absolute inset-0 z-0 pointer-events-none"
           style={{
             background: 'radial-gradient(ellipse 80% 70% at 75% 35%, #7a0f1b 0%, #42070d 40%, #170205 75%, #050001 100%)'
@@ -190,18 +203,18 @@ export default function Home() {
         >
           {/* Ambient Concentric Ripple in Hero backdrop */}
           <div className="absolute right-0 bottom-0 w-96 h-96 pointer-events-none opacity-30 sm:opacity-40">
-            <ConcentricRipple 
-              id="hero-ambient" 
-              variant="dark-ambient" 
-              placement="bottom-right" 
+            <ConcentricRipple
+              id="hero-ambient"
+              variant="dark-ambient"
+              placement="bottom-right"
             />
           </div>
           {/* Subtle Technical Outlined Ripple Arc in Hero top-right */}
           <div className="absolute right-0 top-0 w-80 h-80 pointer-events-none opacity-20 sm:opacity-30">
-            <ConcentricRipple 
-              id="hero-outline" 
-              variant="outline-red" 
-              placement="top-right" 
+            <ConcentricRipple
+              id="hero-outline"
+              variant="outline-red"
+              placement="top-right"
             />
           </div>
         </div>
@@ -216,7 +229,7 @@ export default function Home() {
               <span>Ideas &rarr; Code &rarr; Real Solutions</span>
             </div>
 
-            <h1 
+            <h1
               className="font-bold tracking-tight text-3xl sm:text-5xl lg:text-6xl mb-6 leading-[1.12]"
               style={{ fontFamily: 'var(--font-display)', color: '#FFFFFF' }}
             >
@@ -231,16 +244,16 @@ export default function Home() {
               )}
             </p>
 
-            <div 
+            <div
               className="flex flex-wrap items-center gap-4 transition-all duration-500"
-              style={{ 
-                opacity: showPills ? 1 : 0, 
-                transform: showPills ? 'translateY(0)' : 'translateY(12px)' 
+              style={{
+                opacity: showPills ? 1 : 0,
+                transform: showPills ? 'translateY(0)' : 'translateY(12px)'
               }}
             >
               {/* Primary CTA (design.md #38) */}
-              <Link 
-                to="/contact" 
+              <Link
+                to="/contact"
                 onClick={() => trackGetStartedClick({
                   button_location: 'home_hero',
                   button_text: 'Start a Project',
@@ -251,8 +264,8 @@ export default function Home() {
               </Link>
 
               {/* Outline CTA (design.md #38) */}
-              <Link 
-                to="/services" 
+              <Link
+                to="/services"
                 className="inline-flex items-center justify-center bg-transparent border border-white text-white hover:bg-white hover:text-[#0B0B0F] font-medium text-sm sm:text-base px-6 py-3 rounded-full transition-all duration-200 gap-2"
               >
                 Explore Services <ArrowRight size={15} />
@@ -415,53 +428,47 @@ export default function Home() {
           </h2>
         </div>
 
-        {/* Continuous Flowing Horizontal Marquee of Client Logos */}
-        <div className="relative overflow-hidden max-w-full">
-          {/* Edge Fade Gradients */}
-          <div className="pointer-events-none absolute left-0 top-0 bottom-0 w-16 sm:w-32 bg-gradient-to-r from-[#F8FAFC] via-[#F8FAFC]/80 to-transparent z-20" />
-          <div className="pointer-events-none absolute right-0 top-0 bottom-0 w-16 sm:w-32 bg-gradient-to-l from-[#F8FAFC] via-[#F8FAFC]/80 to-transparent z-20" />
-
-          <div className="overflow-hidden py-2">
-            <div className="animate-marquee gap-4 sm:gap-6 flex items-center">
-              {[...clients, ...clients, ...clients, ...clients, ...clients].map((client, idx) => {
-                const cardContent = (
-                  <>
-                    <div className="h-16 sm:h-20 w-36 sm:w-44 px-4 sm:px-6 py-2.5 rounded-[6px] bg-white border border-[#E5E7EB] hover:border-[#EF4444]/60 shadow-[0_1px_3px_rgba(0,0,0,0.04)] group-hover:shadow-md transform group-hover:-translate-y-1 transition-all duration-300 flex items-center justify-center">
-                      <img
-                        src={client.logo}
-                        alt={client.name}
-                        className="max-h-10 sm:max-h-12 max-w-full object-contain transform group-hover:scale-105 transition-all duration-300"
-                        loading="lazy"
-                      />
-                    </div>
-                    <span className="text-[11px] font-medium text-[#64748B] group-hover:text-[#0B0B0F] mt-2 transition-colors whitespace-nowrap">
-                      {client.name}
-                    </span>
-                  </>
-                );
-
-                return client.link ? (
-                  <a
-                    key={`${client.name}-${idx}`}
-                    href={client.link}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    title={`${client.name} — ${client.category} (Visit Live Site)`}
-                    className="group flex flex-col items-center justify-center shrink-0 transition-all duration-300 cursor-pointer"
-                  >
-                    {cardContent}
-                  </a>
-                ) : (
-                  <div
-                    key={`${client.name}-${idx}`}
-                    title={`${client.name} — ${client.category}`}
-                    className="group flex flex-col items-center justify-center shrink-0 transition-all duration-300 cursor-default"
-                  >
-                    {cardContent}
+        {/* Single-Instance Client Logos */}
+        <div className="max-w-[1200px] mx-auto px-6 sm:px-10 py-2">
+          <div className="flex flex-wrap items-center justify-center gap-4 sm:gap-6">
+            {clients.map((client, idx) => {
+              const cardContent = (
+                <>
+                  <div className="h-16 sm:h-20 w-36 sm:w-44 px-4 sm:px-6 py-2.5 rounded-[6px] bg-white border border-[#E5E7EB] hover:border-[#EF4444]/60 shadow-[0_1px_3px_rgba(0,0,0,0.04)] group-hover:shadow-md transform group-hover:-translate-y-1 transition-all duration-300 flex items-center justify-center">
+                    <img
+                      src={client.logo}
+                      alt={client.name}
+                      className="max-h-10 sm:max-h-12 max-w-full object-contain transform group-hover:scale-105 transition-all duration-300"
+                      loading="lazy"
+                    />
                   </div>
-                );
-              })}
-            </div>
+                  <span className="text-[11px] font-medium text-[#64748B] group-hover:text-[#0B0B0F] mt-2 transition-colors whitespace-nowrap">
+                    {client.name}
+                  </span>
+                </>
+              );
+
+              return client.link ? (
+                <a
+                  key={`${client.name}-${idx}`}
+                  href={client.link}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  title={`${client.name} — ${client.category} (Visit Live Site)`}
+                  className="group flex flex-col items-center justify-center shrink-0 transition-all duration-300 cursor-pointer"
+                >
+                  {cardContent}
+                </a>
+              ) : (
+                <div
+                  key={`${client.name}-${idx}`}
+                  title={`${client.name} — ${client.category}`}
+                  className="group flex flex-col items-center justify-center shrink-0 transition-all duration-300 cursor-default"
+                >
+                  {cardContent}
+                </div>
+              );
+            })}
           </div>
         </div>
       </section>
@@ -485,16 +492,16 @@ export default function Home() {
         {/* 6-Card Grid (design.md #31, #32, #41, #42) */}
         <div className="grid grid-cols-2 md:grid-cols-2 lg:grid-cols-3 gap-3 sm:gap-5">
           {services.map((svc, i) => (
-            <div 
-              key={i} 
+            <div
+              key={i}
               className="relative overflow-hidden p-4 sm:p-6 bg-white border border-[#E5E7EB] rounded-[6px] transition-all duration-300 hover:border-[#EF4444] hover:shadow-sm flex flex-col justify-between group"
             >
               {/* Subtle Concentric Ripple Corner Accent on Hover */}
               <div className="absolute -right-8 -bottom-8 w-32 h-32 pointer-events-none opacity-0 group-hover:opacity-75 transition-all duration-300 transform group-hover:scale-110">
-                <ConcentricRipple 
-                  id={`home-svc-${i}`} 
-                  variant="soft-rose" 
-                  placement="bottom-right" 
+                <ConcentricRipple
+                  id={`home-svc-${i}`}
+                  variant="soft-rose"
+                  placement="bottom-right"
                 />
               </div>
 
@@ -511,8 +518,8 @@ export default function Home() {
                   {svc.desc}
                 </p>
               </div>
-              <Link 
-                to="/services" 
+              <Link
+                to="/services"
                 className="inline-flex items-center gap-1 sm:gap-1.5 text-[10px] sm:text-xs font-semibold text-[#0B0B0F] group-hover:text-[#EF4444] transition-colors relative z-10 mt-auto uppercase sm:normal-case tracking-wider sm:tracking-normal"
               >
                 <span className="sm:hidden">Explore</span>
@@ -562,10 +569,10 @@ export default function Home() {
             >
               {/* Concentric Ripple Corner Accent on Hover */}
               <div className="absolute -right-8 -bottom-8 w-32 h-32 pointer-events-none opacity-0 group-hover:opacity-75 transition-all duration-300 transform group-hover:scale-110">
-                <ConcentricRipple 
-                  id={`home-spec-${i}`} 
-                  variant="soft-rose" 
-                  placement="bottom-right" 
+                <ConcentricRipple
+                  id={`home-spec-${i}`}
+                  variant="soft-rose"
+                  placement="bottom-right"
                 />
               </div>
 
@@ -621,10 +628,10 @@ export default function Home() {
       <section className="relative overflow-hidden py-12 sm:py-14 px-6 sm:px-10 bg-[#F8FAFC] border-y border-[#E5E7EB]">
         {/* Subtle Architectural Neutral Ripple Watermark */}
         <div className="absolute -right-16 -bottom-16 w-96 h-96 pointer-events-none opacity-40">
-          <ConcentricRipple 
-            id="why-choose-ripple" 
-            variant="neutral-light" 
-            placement="bottom-right" 
+          <ConcentricRipple
+            id="why-choose-ripple"
+            variant="neutral-light"
+            placement="bottom-right"
           />
         </div>
 
@@ -708,10 +715,10 @@ export default function Home() {
             <div key={idx} className="relative overflow-hidden p-4 sm:p-6 border border-[#E5E7EB] rounded-[6px] bg-[#FFFFFF] hover:border-[#EF4444] transition-all duration-200 group flex flex-col">
               {/* Mini-target ripple as a subtle corner watermark */}
               <div className="absolute -right-4 -bottom-4 w-20 h-20 pointer-events-none opacity-0 group-hover:opacity-40 transition-opacity duration-300">
-                <ConcentricRipple 
-                  id={`home-process-${idx}`} 
-                  variant="outline-red" 
-                  placement="bottom-right" 
+                <ConcentricRipple
+                  id={`home-process-${idx}`}
+                  variant="outline-red"
+                  placement="bottom-right"
                 />
               </div>
 
@@ -752,7 +759,7 @@ export default function Home() {
               <div className="relative z-10 flex items-center justify-between mb-6">
                 <div className="flex gap-1 sm:gap-1.5 text-[#FBBC05]">
                   {/* 5 Stars */}
-                  {[1,2,3,4,5].map(i => (
+                  {[1, 2, 3, 4, 5].map(i => (
                     <svg key={i} className="w-4 h-4 sm:w-5 sm:h-5 fill-current" viewBox="0 0 20 20">
                       <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
                     </svg>
@@ -787,7 +794,7 @@ export default function Home() {
               </div>
               <div className="relative z-10 flex items-center justify-between mb-6">
                 <div className="flex gap-1 sm:gap-1.5 text-[#FBBC05]">
-                  {[1,2,3,4,5].map(i => (
+                  {[1, 2, 3, 4, 5].map(i => (
                     <svg key={i} className="w-4 h-4 sm:w-5 sm:h-5 fill-current" viewBox="0 0 20 20">
                       <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
                     </svg>
@@ -821,7 +828,7 @@ export default function Home() {
               </div>
               <div className="relative z-10 flex items-center justify-between mb-6">
                 <div className="flex gap-1 sm:gap-1.5 text-[#FBBC05]">
-                  {[1,2,3,4,5].map(i => (
+                  {[1, 2, 3, 4, 5].map(i => (
                     <svg key={i} className="w-4 h-4 sm:w-5 sm:h-5 fill-current" viewBox="0 0 20 20">
                       <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
                     </svg>
@@ -860,6 +867,13 @@ export default function Home() {
 
       {/* 
         ========================================================================
+        INSTAGRAM POSTERS SLIDE SECTION
+        ========================================================================
+      */}
+      <InstagramPosters />
+
+      {/* 
+        ========================================================================
         FAQ & ANSWER ENGINE OPTIMIZATION (AEO) SECTION
         ========================================================================
       */}
@@ -870,7 +884,7 @@ export default function Home() {
         FINAL CTA SECTION (With Layered Concentric Rings in Tekloria Brand Colors)
         ========================================================================
       */}
-      <CtaSection 
+      <CtaSection
         id="home"
         badge="Next Steps"
         title="Ready to scale your business?"
